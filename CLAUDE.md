@@ -23,6 +23,7 @@
 | タスクに紐づく疑問・調査・相談 | 該当Issueへの**コメント**（独立した論点なら `question` ラベルで別Issue） | 議論のログはIssueに残し、リポジトリのファイルには残さない |
 | 車両の技術仕様・計算根拠 | `docs/spec/` | 一次情報。git で変更履歴を追える |
 | 加工・組立の手順とノウハウ | `docs/howto/` | 初めて作業する人向けの手順書 |
+| NC加工（NV2の操作・SOLIDWORKS CAM） | 別リポジトリ `nc-machining-nv2` | 共用の機械で、この車両以外でも使うため。こちらには書かない |
 | 写真・図 | `docs/images/` | 撮影してほしい写真の一覧もここ |
 | 後輩向けの使い方の手順 | `docs/onboarding/` | GitHub と Claude の使い方 |
 | CADデータ（SolidWorks・STEP） | **GitHub Releases** に年度ごとの zip で添付 | ファイルが大きく、リポジトリ本体に入れると重くなるため |
