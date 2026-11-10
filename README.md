@@ -30,7 +30,7 @@
 | 知りたいこと | 場所 |
 |---|---|
 | 車両の仕様・設計の根拠 | [`docs/spec/`](./docs/spec/)（まず [`power.md`](./docs/spec/power.md) から） |
-| NCフライスの使い方・安全手順 | [`docs/howto/nc-milling.md`](./docs/howto/nc-milling.md) |
+| NCフライスの使い方・安全手順、SOLIDWORKS CAM | 別リポジトリ [`nc-machining-nv2`](https://github.com/ntakao2006-web/nc-machining-nv2)（閲覧には招待が必要） |
 | やること・進捗 | [Issues](../../issues) |
 | CADデータ | [Releases](../../releases)（年度ごとの zip） |
 | GitHub と Claude の使い方 | [`docs/onboarding/`](./docs/onboarding/) |

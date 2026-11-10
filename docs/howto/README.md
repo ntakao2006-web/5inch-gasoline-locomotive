@@ -7,7 +7,9 @@
 
 | ファイル | 内容 |
 |---|---|
-| [`nc-milling.md`](./nc-milling.md) | NCフライス（イワシタ NV2 / ファナック 0i-MF）の操作と安全手順 |
+| （まだなし） | |
+
+**NC加工（イワシタ NV2 の操作・安全手順、SOLIDWORKS CAM）は、別のリポジトリ [`nc-machining-nv2`](https://github.com/ntakao2006-web/nc-machining-nv2) にまとめている。** NV2 は共用の機械で、この車両に限らず使うため。
 
 ## 執筆ルール
 
