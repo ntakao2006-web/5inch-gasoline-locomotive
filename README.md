@@ -32,7 +32,7 @@
 | 車両の仕様・設計の根拠 | [`docs/spec/`](./docs/spec/)（まず [`power.md`](./docs/spec/power.md) から） |
 | NCフライスの使い方・安全手順、SOLIDWORKS CAM | 別リポジトリ [`nc-machining-nv2`](https://github.com/ntakao2006-web/nc-machining-nv2)（公開。誰でも読める） |
 | 車両・部品・工具の実物 | マサケンにまとめて置いてある（2026年度末時点） |
-| やること・進捗 | [Issues](../../issues) |
+| 来年度にやること | [`docs/next-year.md`](./docs/next-year.md) |
 | CADデータ | [Releases](../../releases)（年度ごとの zip） |
 | GitHub と Claude の使い方 | [`docs/onboarding/`](./docs/onboarding/) |
 | 管理のルール | [`CLAUDE.md`](./CLAUDE.md) |
